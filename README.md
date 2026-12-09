@@ -132,7 +132,7 @@ Disajikan oleh FastAPI di `/app/`. Buka http://localhost:8000, klik **Mulai Kame
 1. Upload folder `bisindo_ml` ke GitHub (repo `bisindo-live`), termasuk `models/`.
 2. Di https://railway.com: **Login with GitHub** → **New Project** → **Deploy from GitHub repo** → pilih `bisindo-live`.
 3. Tambah variabel `PORT` = `7860`, lalu **Settings → Networking → Generate Domain** (port `7860`).
-4. Buka `https://<nama>.up.railway.app`.
+4. Buka `https://bisindo-live-production.up.railway.app`.
 
 **Cadangan: laptop + Cloudflare Tunnel.** Klik dua kali **`jalankan_demo.bat`**, lalu bagikan link `https://....trycloudflare.com` yang muncul. Link ini berganti setiap sesi.
 
